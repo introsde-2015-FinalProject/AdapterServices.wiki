@@ -1,4 +1,3 @@
-## API Documentation
 ### **@GET /motivation**
 
 Get motivation joke phrase of Chuck Norris used to motivate the user.
